@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="back:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/back_jar</output-path>
+    <root id="archive" name="back.jar">
+      <element id="module-output" name="back" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/src/main/resources/fastcgi-lib.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>

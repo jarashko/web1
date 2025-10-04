@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="null.css">
+		<link rel="stylesheet" href="style.css">
+		<style>
+			#table {
+				border: 2px solid #333;
+				background-color: #f0f0f0;
+			}
+			
+			.header_container .title {
+				font-family: cursive !important;
+				color: #2c3e50 !important;
+				font-size: 18px !important;
+			}
+			
+			body {
+				margin: 0;
+				padding: 0;
+			}
+			
+			.x-btn:hover {
+				background-color: rgba(92, 92, 186, 0.3);
+				transform: scale(1.05);
+			}
+			
+			.form_container {
+				font-size: 14px;
+				color: #333;
+			}
+			
+			.form_container .form_label {
+				font-weight: bold;
+			}
+			
+			.button_container {
+				margin: 2% 0;
+				padding: 1% 0;
+			}
+			
+			.form_radio {
+				margin: 1% 0;
+			}
+			
+			.block .title {
+				font-size: 16px;
+				margin-bottom: 10px;
+			}
+			
+			.header_container.block .title {
+				font-size: 20px;
+				text-align: center;
+			}
+		</style>
+		<title>Web #1</title>
+	</head>
+	<body>
+		<div class="content">
+
+			<div class="header_container block">
+				<p class="title">Лабораторная работа №1 (Веб-программирование)</p>
+				<p class="subtitle">Баширов Анар Керимович, Р3318 <span>(388118)</span></p>
+			</div>
+
+			<div class="subject_container">
+				<div class="canvas_container block">
+					<p class="title">Координатная плоскость</p>
+					<canvas class="canvas" id="canvas" width="500" height="500"></canvas>
+				</div>
+				<div class="form_container block">
+					<p class="title">ФОРМА ЗАПРОСА</p>
+					<form id="request_form">
+	
+						<label class="form_label">Изменение Х:</label>
+						<div class="button_container">
+							<button type="button" class="x-btn" data-value="-5">-5</button>
+							<button type="button" class="x-btn" data-value="-4">-4</button>
+							<button type="button" class="x-btn" data-value="-3">-3</button>
+							<button type="button" class="x-btn" data-value="-2">-2</button>
+							<button type="button" class="x-btn" data-value="-1">-1</button>
+							<button type="button" class="x-btn" data-value="0">0</button>
+							<button type="button" class="x-btn" data-value="1">1</button>
+							<button type="button" class="x-btn" data-value="2">2</button>
+							<button type="button" class="x-btn" data-value="3">3</button>
+						</div>
+						<input type="hidden" id="x" name="x" value="0" />
+	
+						<br /><br />
+	
+						<label class="form_label" for="y">Изменение Y:</label>
+						<input required type="text" autocomplete="off" id="y" name="y" placeholder="Введите число от -5 до 5 (пример: -3.5)" />
+	
+						<br /><br />
+	
+						<label class="form_label">Изменение R:</label>
+						<div class="radio_container">
+							<div class="form_radio">
+								<input id="radio-1" type="radio" name="r" value="1" checked>
+								<label for="radio-1">1</label>
+							</div>
+							<div class="form_radio">
+								<input id="radio-1.5" type="radio" name="r" value="1.5">
+								<label for="radio-1.5">1.5</label>
+							</div>
+							<div class="form_radio">
+								<input id="radio-2" type="radio" name="r" value="2">
+								<label for="radio-2">2</label>
+							</div>
+							<div class="form_radio">
+								<input id="radio-2.5" type="radio" name="r" value="2.5">
+								<label for="radio-2.5">2.5</label>
+							</div>
+							<div class="form_radio">
+								<input id="radio-3" type="radio" name="r" value="3">
+								<label for="radio-3">3</label>
+							</div>
+						</div>
+	
+						<input type="submit" class="form_button" value="Отправить"/>
+					</form>
+					<button class="form_button" onclick="clearTable()">Очистить таблицу</button>
+					
+				</div>
+				<div class="table_container block">
+					<p class="title">РЕЗУЛЬТАТ</p>
+	
+					<div class="table" id="table">
+						<div class="table_row header">
+							<p class="title">X</p>
+							<p class="title">Y</p>
+							<p class="title">R</p>
+							<p class="title">Status</p>
+							<p class="title">Time</p>
+						</div>
+					</div>
+	
+				</div>
+	
+			</div>
+		</div>
+	
+		<script src="script.js"></script>
+		<script src="request.js"></script>
+	</body>
+</html>
